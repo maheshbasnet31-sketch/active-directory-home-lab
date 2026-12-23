@@ -26,29 +26,12 @@ Virtual machines communicate over an isolated VirtualBox Internal Network (`intn
 * **Account Recovery:** Handled forgotten user credentials and account lockouts via `dsa.msc` password resets and account unlocks.
 
 ## Screenshots
-<img width="1907" height="1077" alt="Screenshot 2026-12-15 113050" src="https://github.com/user-attachments/assets/dc903c26-4502-4b0e-8078-4c73d73f3d64" />
-<img width="1896" height="1077" alt="Screenshot 2026-12-15 111753" src="https://github.com/user-attachments/assets/5fa16526-b4cb-46a6-803f-cb3618ee48c0" />
-<img width="1896" height="1077" alt="Screenshot 2026-12-15 111753" src="https://github.com/user-attachments/assets/c58d5fe2-b028-4583-bdbb-66eb8ba36cd4" />
-<img width="1913" height="1067" alt="Screenshot 2026-12-14 180747" src="https://github.com/user-attachments/assets/9be40586-a01a-436b-81fe-8716be8cc65a" />
-<img width="1913" height="1067" alt="Screenshot 2026-12-14 180747" src="https://github.com/user-attachments/assets/e2adc01a-e27e-44f4-8120-c8f545257604" />
-<img width="1917" height="1078" alt="Screenshot 2026-12-14 180028" src="https://github.com/user-attachments/assets/361050ed-633a-49ac-9335-5d1fac0d25f5" />
-<img width="1917" height="1078" alt="Screenshot 2026-12-14 180028" src="https://github.com/user-attachments/assets/9af82584-e7d8-496e-9afb-f2775bb85d50" />
-<img width="1917" height="1078" alt="Screenshot 2026-12-23 185347" src="https://github.com/user-attachments/assets/ecdc4ff3-e7ff-4f43-9fb3-c30a34a8f4c3" />
-<img width="1917" height="1078" alt="Screenshot 2026-12-23 185347" src="https://github.com/user-attachments/assets/4c132b6c-d03e-4aa6-b465-b1ee02cf5b3c" />
-<img width="1907" height="1077" alt="Screenshot 2026-12-15 113050" src="https://github.com/user-attachments/assets/9c7c1363-cecd-4201-b9c6-6174e77cdeb0" />
-<img width="1913" height="1067" alt="Screenshot 2026-12-14 180747" src="https://github.com/user-attachments/assets/e81d5932-db9b-493d-8279-7c69ea3bf2ec" />
-<img width="1917" height="1078" alt="Screenshot 2026-12-14 180028" src="https://github.com/user-attachments/assets/7ccfae6b-3177-4241-8c16-430f73399b79" />
-<img width="1917" height="1078" alt="Screenshot 2026-12-14 180028" src="https://github.com/user-attachments/assets/20b3ee13-57c4-4ec9-a253-74986d3ebd6c" />
-<img width="1917" height="1078" alt="Screenshot 2026-12-23 185347" src="https://github.com/user-attachments/assets/166dbffe-1cd3-40c2-97ff-b2b0f8d93cb6" />
-<img width="1917" height="1078" alt="Screenshot 2026-12-23 185347" src="https://github.com/user-attachments/assets/84bf4343-57fb-4d09-8229-a812cd6bf0e2" />
-<img width="1907" height="1077" alt="Screenshot 2026-12-15 113050" src="https://github.com/user-attachments/assets/4822163d-6931-480f-a75f-c8ef88e70222" />
-<img width="1907" height="1077" alt="Screenshot 2026-12-15 113050" src="https://github.com/user-attachments/assets/01f8a6dd-5739-4fcc-8e03-52d1fe593c82" />
-<img width="1896" height="1077" alt="Screenshot 2026-12-15 111753" src="https://github.com/user-attachments/assets/2ed4ca8c-9037-42b0-9cbc-57a913edcfd3" />
-<img width="1896" height="1077" alt="Screenshot 2026-12-15 111753" src="https://github.com/user-attachments/assets/bcb5e426-a61c-4f78-b228-a6785f7daaf6" />
-<img width="1917" height="1078" alt="Screenshot 2026-12-23 185347" src="https://github.com/user-attachments/assets/97266950-7dce-406b-ae52-7fadffa5cefd" />
-<img width="1907" height="1077" alt="Screenshot 2026-12-15 113050" src="https://github.com/user-attachments/assets/573cebc3-ecb3-43a0-97f6-afbf8af4cfaf" />
-<img width="1896" height="1077" alt="Screenshot 2026-12-15 111753" src="https://github.com/user-attachments/assets/e94b68ec-e7b3-46be-a8f2-55b468adc751" />
-<img width="1913" height="1067" alt="Screenshot 2026-12-14 180747" src="https://github.com/user-attachments/assets/7726f0c2-d25a-4248-bd6d-e2c9bf1e5a5f" />
-<img width="1913" height="1067" alt="Screenshot 2026-12-14 180747" src="https://github.com/user-attachments/assets/ecbbf364-f040-4693-9173-6d1d75c8766b" />
-<img width="1917" height="1078" alt="Screenshot 2026-12-14 180028" src="https://github.com/user-attachments/assets/b97cf242-b02c-46ed-af33-efce62d45bfb" />
 
+<img width="1917" height="1078" alt="Screenshot 2026-12-23 185347" src="https://github.com/user-attachments/assets/42a9fc31-aaa4-43f3-bd71-414ccac05f44" />
+<img width="1907" height="1077" alt="Screenshot 2026-12-15 113050" src="https://github.com/user-attachments/assets/a4381048-6bfa-41ba-aad1-f92e5a6caa88" />
+<img width="1896" height="1077" alt="Screenshot 2026-12-15 111753" src="https://github.com/user-attachments/assets/897d3dfb-d962-4f01-bf61-86016841f235" />
+<img width="1913" height="1067" alt="Screenshot 2026-12-14 180747" src="https://github.com/user-attachments/assets/ce2e6b4f-84e8-4fdc-9fc5-fc67a8c5aab9" />
+<img width="1917" height="1078" alt="Screenshot 2026-12-14 180028" src="https://github.com/user-attachments/assets/c408c373-e167-4198-9204-9288ab61abb3" />
+
+5. **Mapped `Finance Share (F:)` Drive & `DC01` Verification**  
+   <img width="1917" height="1078" alt="Screenshot 2026-12-23 185347" src="https://github.com/user-attachments/assets/ecdc4ff3-e7ff-4f43-9fb3-c30a34a8f4c3" />
