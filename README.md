@@ -26,8 +26,5 @@ All virtual machines communicate over an isolated VirtualBox Internal Network (`
 * **Resolved Duplicate IP Conflict:** Diagnosed and cleared IP address conflicts on the isolated `intnet` adapter to restore reliable client-server communication.
 
 ## Screenshots
+<img width="1896" height="1077" alt="Screenshot 2026-12-15 111753" src="https://github.com/user-attachments/assets/2987d668-308a-4d2d-a7f2-95693fc98cac" />
 
-*(Upload your screenshots here using GitHub's drag-and-drop image uploader)*
-1. Active Directory Users and Computers (`dsa.msc`) showing `corp.local` OU structure and `sarah.chen`
-2. Group Policy Management (`gpmc.msc`) showing Drive Mapping & Account Lockout policies
-3. `Win11-Client01` File Explorer showing the GPO-mapped `F:` drive connected as `CORP\sarah.chen`
